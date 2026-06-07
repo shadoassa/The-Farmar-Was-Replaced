@@ -7,15 +7,9 @@ def pumpkin():
 			move(North)
 		move(East)
 
+	change_hat(Hats.Traffic_Cone)
+
 #通常セットアップ		
 def regular():
 	clear()
-	for i in range(get_world_size()/2):
-		for j in range(get_world_size()):
-			till()
-			move(North)
-		move(East)
-	for i in range(get_world_size()/2):
-		move(West)
-
 	change_hat(Hats.Traffic_Cone)

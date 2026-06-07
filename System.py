@@ -13,8 +13,8 @@ def pumpkin():
 		if harvest_flug == 1:
 			harvest()
 
-#通常収穫関数
-def regular():
+#まんべんなく収穫する関数
+def evenly():
 	while True:
 		for i in range(get_world_size()):
 			for j in range(get_world_size()):
