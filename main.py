@@ -1,7 +1,9 @@
 import Setup
-import System
-import Companion
+import Pumpkin
+
+#混作収穫: Setup.regular() & Companion.go()
+#カボチャ収穫: Setup.pumpkin() & Pumpkin.go()
 
 if __name__ == "__main__":
-	Setup.regular()
-	Companion.go()
+	Setup.pumpkin()
+	Pumpkin.go()
